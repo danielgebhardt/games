@@ -2,7 +2,8 @@
 //
 // To add a game: put a screenshot in screenshots/ (PNG or JPG, about 780 px wide
 // for a portrait phone shot), then add an entry at the top of this list.
-// Leave out `apk` or `ipa` if the game doesn't have one yet.
+// Leave out `apk` or `ipa` if the game doesn't have one yet: the card then
+// shows a greyed-out "soon" button in its place, so the cards still line up.
 //
 //   added:  optional, the date it went on this page (YYYY-MM-DD). For 30
 //           days after that the game gets a "New" badge.

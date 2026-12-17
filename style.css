@@ -130,20 +130,32 @@ a { color: inherit; }
 }
 .blurb { margin: 0 0 14px; color: var(--muted); flex: 1; }
 
-.buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
 .btn {
-  display: inline-block;
-  padding: 10px 14px;
+  display: block;
+  padding: 10px 6px;
+  text-align: center;
+  white-space: nowrap;
   border: 1px solid var(--line);
   border-radius: 10px;
   text-decoration: none;
   font-weight: 600;
-  font-size: 15px;
+  font-size: 14px;
 }
 .btn:hover { border-color: var(--muted); }
+.btn.soon {
+  border-style: dashed;
+  color: var(--muted);
+  opacity: 0.6;
+  cursor: default;
+}
+.btn.soon:hover { border-color: var(--line); }
 .btn.play {
-  flex: 1 0 100%;
-  text-align: center;
+  grid-column: 1 / -1;
   background: var(--accent);
   border-color: var(--accent);
   color: var(--accent-ink);

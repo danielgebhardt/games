@@ -79,6 +79,13 @@
         return age >= 0 && age < NEW_DAYS;
       }
 
+      // A download button, or a greyed-out "soon" one when the game has no file yet,
+      // so every card has the same buttons and they line up side by side.
+      function download(url, label, soonLabel) {
+        if (url) return el('a', { href: url, class: 'btn', text: label });
+        return el('span', { class: 'btn soon', 'aria-disabled': 'true', title: 'Coming soon', text: soonLabel });
+      }
+
       window.GAMES.forEach(function (g) {
         var shot = el('a', { href: g.web, class: 'shot' + (g.landscape ? ' wide' : ''), 'aria-label': 'Play ' + g.name }, [
           el('img', { src: g.shot, alt: 'Screenshot of ' + g.name, loading: 'lazy' })
@@ -89,8 +96,8 @@
 
         var buttons = el('div', { class: 'buttons' }, [
           el('a', { href: g.web, class: 'btn play', text: 'Play' }),
-          g.apk ? el('a', { href: g.apk, class: 'btn', text: 'Android app' }) : null,
-          g.ipa ? el('a', { href: g.ipa, class: 'btn', text: 'iPhone app (.ipa)' }) : null
+          download(g.apk, 'Android app', 'Android: soon'),
+          download(g.ipa, 'iPhone app (.ipa)', 'iPhone: soon')
         ]);
 
         var card = el('article', { class: 'card' }, [
