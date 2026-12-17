@@ -1,0 +1,65 @@
+// The list of games shown on the page, newest first.
+//
+// To add a game: put a screenshot in screenshots/ (PNG or JPG, about 780 px wide
+// for a portrait phone shot), then add an entry at the top of this list.
+// Leave out `apk` or `ipa` if the game doesn't have one yet.
+//
+//   added:  optional, the date it went on this page (YYYY-MM-DD). For 30
+//           days after that the game gets a "New" badge.
+//   shot:   the screenshot file; `landscape: true` if it's a sideways game.
+window.GAMES = [
+  {
+    name: 'Marching Orders',
+    kind: 'Puzzle',
+    blurb:
+      'An ant-picnic puzzle. Send squads of ants marching round the plate to carry off the crumbs of their colour, in the right order. 150 levels.',
+    shot: 'screenshots/marching-orders.png',
+    web: 'https://danielgebhardt.github.io/marching-orders/',
+    source: 'https://github.com/danielgebhardt/marching-orders',
+  },
+  {
+    name: 'Blockers Gonna Block',
+    kind: 'Puzzle',
+    blurb:
+      'Slide coloured blocks around a box and push each one out through a gate of its own colour. They are all in each other’s way. 340 levels.',
+    shot: 'screenshots/blockers-gonna-block.png',
+    web: 'https://danielgebhardt.github.io/blockers-gonna-block/',
+    apk: 'https://github.com/danielgebhardt/blockers-gonna-block/releases/download/latest/blockers-gonna-block.apk',
+    ipa: 'https://github.com/danielgebhardt/blockers-gonna-block/releases/download/latest/blockers-gonna-block.ipa',
+    source: 'https://github.com/danielgebhardt/blockers-gonna-block',
+  },
+  {
+    name: 'Sorty McSort Sort',
+    kind: 'Puzzle',
+    blurb:
+      'Tap a block and it slides off the way its arrow points. If something’s in the way it bounces back and you lose a heart. 600 levels, then endless.',
+    shot: 'screenshots/sortymcsortsort.png',
+    web: 'https://danielgebhardt.github.io/sortymcsortsort/',
+    apk: 'https://github.com/danielgebhardt/sortymcsortsort/releases/download/latest/sorty-mcsort-sort.apk',
+    ipa: 'https://github.com/danielgebhardt/sortymcsortsort/releases/download/latest/sorty-mcsort-sort.ipa',
+    source: 'https://github.com/danielgebhardt/sortymcsortsort',
+  },
+  {
+    name: 'Cylinder Protection',
+    kind: 'Tower defense',
+    blurb:
+      'The Blight creeps along the moon-roads toward the Moonwell. Plant elemental blooms, spread the Moonwell’s glow and hold the line until dawn. Play it sideways.',
+    shot: 'screenshots/cylinder-protection.jpg',
+    landscape: true,
+    web: 'https://danielgebhardt.github.io/Cylinder-Protection/',
+    apk: 'https://github.com/danielgebhardt/Cylinder-Protection/releases/download/latest/cylinder-protection.apk',
+    ipa: 'https://github.com/danielgebhardt/Cylinder-Protection/releases/download/latest/cylinder-protection.ipa',
+    source: 'https://github.com/danielgebhardt/Cylinder-Protection',
+  },
+  {
+    name: 'The Warden’s Flame',
+    kind: 'Dungeon crawler',
+    blurb:
+      'The town’s beacon is dying. Descend 20 floors of ancient ruins, defeat the Ember Warden and carry its flame home, if you can survive the way back.',
+    shot: 'screenshots/the-wardens-flame.png',
+    web: 'https://danielgebhardt.github.io/the-wardens-flame/',
+    apk: 'https://github.com/danielgebhardt/the-wardens-flame/releases/download/latest/wardens-flame.apk',
+    ipa: 'https://github.com/danielgebhardt/the-wardens-flame/releases/download/latest/wardens-flame.ipa',
+    source: 'https://github.com/danielgebhardt/the-wardens-flame',
+  },
+];
