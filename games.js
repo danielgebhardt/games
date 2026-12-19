@@ -10,6 +10,16 @@
 //   shot:   the screenshot file; `landscape: true` if it's a sideways game.
 window.GAMES = [
   {
+    name: 'Dawnshard',
+    kind: 'RPG',
+    blurb:
+      'A turn-based pixel RPG. Lead a party of heroes from the village of Brindle into the wilds to recover the shards of a broken dawn. Chapter 1 is playable.',
+    shot: 'screenshots/dawnshard.png',
+    web: 'https://danielgebhardt.github.io/rpg-game/',
+    source: 'https://github.com/danielgebhardt/rpg-game',
+    added: '2026-12-18',
+  },
+  {
     name: 'Marching Orders',
     kind: 'Puzzle',
     blurb:
