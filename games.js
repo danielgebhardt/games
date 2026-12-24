@@ -10,10 +10,20 @@
 //   shot:   the screenshot file; `landscape: true` if it's a sideways game.
 window.GAMES = [
   {
+    name: 'Dawnshard II: The Long Noon',
+    kind: 'RPG',
+    blurb:
+      'The sequel to Dawnshard, in a richer 2D-meets-3D look. Battles show the turn order ahead, with sun and shade to plan around. Ten chapters. Installing Dawnshard gets you both games.',
+    shot: 'screenshots/dawnshard-the-long-noon.jpg',
+    web: 'https://danielgebhardt.github.io/rpg-game/experiments/long-noon/',
+    source: 'https://github.com/danielgebhardt/rpg-game',
+    added: '2026-12-24',
+  },
+  {
     name: 'Dawnshard',
     kind: 'RPG',
     blurb:
-      'A turn-based pixel RPG. Lead a party of heroes from the village of Brindle into the wilds to recover the shards of a broken dawn. Chapter 1 is playable.',
+      'A turn-based pixel RPG. Lead a party of heroes from the village of Brindle into the wilds to recover the shards of a broken dawn. Ten chapters, start to finish.',
     shot: 'screenshots/dawnshard.png',
     web: 'https://danielgebhardt.github.io/rpg-game/',
     source: 'https://github.com/danielgebhardt/rpg-game',
