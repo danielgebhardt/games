@@ -8,7 +8,21 @@
 //   added:  optional, the date it went on this page (YYYY-MM-DD). For 30
 //           days after that the game gets a "New" badge.
 //   shot:   the screenshot file; `landscape: true` if it's a sideways game.
+//   desktop: true for a game that needs a computer: the card says so in place
+//           of the two download buttons.
 window.GAMES = [
+  {
+    name: 'The Ninth Bridge',
+    kind: 'Tactics RPG',
+    blurb:
+      'Turn-based battles on small 3D battlefields where high ground matters. See the turn order coming, and take back a turn up to three times a battle. An early version, with more on the way.',
+    shot: 'screenshots/the-ninth-bridge.jpg',
+    landscape: true,
+    desktop: true,
+    web: 'https://danielgebhardt.github.io/rpg-strategy-game/',
+    source: 'https://github.com/danielgebhardt/rpg-strategy-game',
+    added: '2026-12-24',
+  },
   {
     name: 'Dawnshard II: The Long Noon',
     kind: 'RPG',

@@ -154,6 +154,12 @@ a { color: inherit; }
   cursor: default;
 }
 .btn.soon:hover { border-color: var(--line); }
+.btn.note {
+  grid-column: 1 / -1;
+  border-style: dashed;
+  color: var(--muted);
+}
+.btn.note:hover { border-color: var(--line); }
 .btn.play {
   grid-column: 1 / -1;
   background: var(--accent);
