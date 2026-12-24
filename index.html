@@ -95,15 +95,18 @@
         if (isNew(g)) title.appendChild(el('span', { class: 'badge', text: 'New' }));
 
         var buttons = el('div', { class: 'buttons' }, [
-          el('a', { href: g.web, class: 'btn play', text: 'Play' }),
+          el('a', { href: g.web, class: 'btn play', text: 'Play' })
+        ].concat(g.desktop ? [
+          el('span', { class: 'btn note', text: 'For computers: mouse and keyboard' })
+        ] : [
           download(g.apk, 'Android app', 'Android: soon'),
           download(g.ipa, 'iPhone app (.ipa)', 'iPhone: soon')
-        ]);
+        ]));
 
         var card = el('article', { class: 'card' }, [
           shot,
           el('div', { class: 'info' }, [
-            el('p', { class: 'kind', text: g.kind + (g.landscape ? ' · landscape' : '') }),
+            el('p', { class: 'kind', text: g.kind + (g.desktop ? ' · computer' : g.landscape ? ' · landscape' : '') }),
             title,
             el('p', { class: 'blurb', text: g.blurb }),
             buttons,
