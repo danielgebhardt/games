@@ -15,7 +15,7 @@ window.GAMES = [
     name: 'Nothing of Value',
     kind: 'Puzzle adventure',
     blurb:
-      'A first-person puzzle adventure in one strange old house. Look closely, open things up and work out how they fit together. An early version: the opening room is ready to play.',
+      'A first-person puzzle adventure in one strange old house. Look closely, open things up and work out how they fit together. Seven rooms, playable from start to finish.',
     shot: 'screenshots/nothing-of-value.jpg',
     web: 'https://danielgebhardt.github.io/escape-room-game/',
     source: 'https://github.com/danielgebhardt/escape-room-game',
