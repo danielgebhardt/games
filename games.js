@@ -25,10 +25,9 @@ window.GAMES = [
     name: 'The Ninth Bridge',
     kind: 'Tactics RPG',
     blurb:
-      'Turn-based battles on small 3D battlefields where high ground matters. See the turn order coming, and take back a turn up to three times a battle. The first two chapters are playable, with more on the way.',
+      'Turn-based battles on small 3D battlefields where high ground matters. See the turn order coming, and take back a turn up to three times a battle. The first four chapters are playable, with more on the way.',
     shot: 'screenshots/the-ninth-bridge.jpg',
     landscape: true,
-    desktop: true,
     web: 'https://danielgebhardt.github.io/rpg-strategy-game/',
     source: 'https://github.com/danielgebhardt/rpg-strategy-game',
     added: '2026-12-24',
