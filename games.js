@@ -12,6 +12,16 @@
 //           of the two download buttons.
 window.GAMES = [
   {
+    name: 'Banneret',
+    kind: 'Tactics RPG',
+    blurb:
+      'Lead a small company through turn-based battles, made for a phone held upright. Match your weapons to theirs, raise your fighters and choose what each one becomes. A prologue, six chapters and three side battles so far.',
+    shot: 'screenshots/banneret.jpg',
+    web: 'https://danielgebhardt.github.io/fe/',
+    source: 'https://github.com/danielgebhardt/fe',
+    added: '2026-12-26',
+  },
+  {
     name: 'Nothing of Value',
     kind: 'Puzzle adventure',
     blurb:
