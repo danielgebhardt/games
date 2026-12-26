@@ -1,4 +1,5 @@
-// The list of games shown on the page, newest first.
+// The list of games, newest first. The page always shows the puzzle games above
+// the rest: any game with "puzzle" in its `kind` goes in that top group.
 //
 // To add a game: put a screenshot in screenshots/ (PNG or JPG, about 780 px wide
 // for a portrait phone shot), then add an entry at the top of this list.

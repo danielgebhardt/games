@@ -18,7 +18,8 @@ Each game has:
 
 1. Put a screenshot in `screenshots/` (PNG or JPG; a phone screenshot is fine).
 2. Add an entry at the top of the list in `games.js`. Set `added` to today's
-   date and the game gets a "New" badge for 30 days.
+   date and the game gets a "New" badge for 30 days. The page always shows
+   puzzle games first, so give a puzzle game a `kind` with "Puzzle" in it.
 3. Push to `main`. GitHub Actions publishes the page within a minute or two.
 
 ## How it's built
