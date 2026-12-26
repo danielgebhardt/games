@@ -16,7 +16,7 @@ window.GAMES = [
     name: 'Banneret',
     kind: 'Tactics RPG',
     blurb:
-      'Lead a small company through turn-based battles, made for a phone held upright. Match your weapons to theirs, raise your fighters and choose what each one becomes. A prologue, eight chapters and four side battles so far.',
+      'Lead a small company through turn-based battles, made for a phone held upright. Match your weapons to theirs, raise your fighters and choose what each one becomes. A prologue, nine chapters, five side battles and the first floors of a tower so far.',
     shot: 'screenshots/banneret.jpg',
     web: 'https://danielgebhardt.github.io/fe/',
     source: 'https://github.com/danielgebhardt/fe',
