@@ -86,7 +86,13 @@
         return el('span', { class: 'btn soon', 'aria-disabled': 'true', title: 'Coming soon', text: soonLabel });
       }
 
-      window.GAMES.forEach(function (g) {
+      // Puzzle games always come first: they are what most visitors play.
+      // Within each group the order is the one in games.js.
+      function isPuzzle(game) { return /puzzle/i.test(game.kind); }
+      var games = window.GAMES.filter(isPuzzle)
+        .concat(window.GAMES.filter(function (g) { return !isPuzzle(g); }));
+
+      games.forEach(function (g) {
         var shot = el('a', { href: g.web, class: 'shot' + (g.landscape ? ' wide' : ''), 'aria-label': 'Play ' + g.name }, [
           el('img', { src: g.shot, alt: 'Screenshot of ' + g.name, loading: 'lazy' })
         ]);
